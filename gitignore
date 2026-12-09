@@ -1,0 +1,4 @@
+#Ignore all the files/folders mentioned here
+#which must not be trscked by git
+
+.env
